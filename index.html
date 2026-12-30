@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vastra Lok | Something for tonight</title>
+<meta name="description" content="A clothes shop page where outfits slide along a rail as you scroll.">
+<link rel="icon" href="img/amber.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Vastra Lok</a>
+  <nav aria-label="Main"><a href="#make">The rail</a><a href="#menu">Clothes</a><a href="#about">Care</a><a href="#find">Fitting</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="far"></div>
+  <h1><span><i>Something</i></span> <span><i>for tonight</i></span></h1>
+  <div class="say"><p>Eight outfits, hung up by colour. Take one off the rail.</p><a class="btn" href="#menu">See the clothes</a></div>
+</div></section>
+
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><div class="wardrobe"><i class="bar"></i><div class="line"><div class="hg"><svg viewBox="0 0 200 90"><path d="M100 48V34q0-8 8-11a13 13 0 1 0-20-11M100 48L16 86H184Z" fill="none" stroke="#2a1420" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></svg><img src="img/amber.webp" alt="" width="733" height="1100"></div><div class="hg"><svg viewBox="0 0 200 90"><path d="M100 48V34q0-8 8-11a13 13 0 1 0-20-11M100 48L16 86H184Z" fill="none" stroke="#2a1420" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></svg><img src="img/teal.webp" alt="" width="733" height="1100"></div><div class="hg"><svg viewBox="0 0 200 90"><path d="M100 48V34q0-8 8-11a13 13 0 1 0-20-11M100 48L16 86H184Z" fill="none" stroke="#2a1420" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></svg><img src="img/dots.webp" alt="" width="733" height="1100"></div><div class="hg"><svg viewBox="0 0 200 90"><path d="M100 48V34q0-8 8-11a13 13 0 1 0-20-11M100 48L16 86H184Z" fill="none" stroke="#2a1420" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></svg><img src="img/varsity.webp" alt="" width="733" height="1100"></div></div></div></div>
+  <div><h2>Along the rail</h2><ol id="steps">
+    <li><h3>The amber dress</h3><p>It turns when you turn, a moment later.</p></li>
+    <li><h3>The canvas jacket</h3><p>Four pockets. You will lose your keys in one of them.</p></li>
+    <li><h3>The dotted top</h3><p>For dancing in a kitchen.</p></li>
+    <li><h3>The college jacket</h3><p>You never went there. Nobody asks.</p></li>
+  </ol></div>
+</div></div></section>
+
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Clothes</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
+
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Wash it cold</h2><p class="rise">Turn it inside out, use less soap than you think, and hang it in the shade.</p><p class="rise">If a button falls off, bring it in. We sew it back while you wait and tell you what is new.</p></div>
+  <div class="pic2 rise"><img src="img/rail.webp" alt="Jackets and shirts on a white rail" width="787" height="1100" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/knit.webp" alt="A man in a sand coloured jumper on a blue background" width="733" height="1100" loading="lazy"></div>
+  <div><h2 class="rise">Try it with the light off</h2><p class="rise">A good dress feels right before you see it. Our fitting room has a curtain, a chair, and a friend if you did not bring one.</p><p class="rise"><a class="btn" href="#menu">Choose an outfit</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(33vw,528px)"><span style="--i:0">V</span><span style="--i:1">a</span><span style="--i:2">s</span><span style="--i:3">t</span><span style="--i:4">r</span><span style="--i:5">a</span></p><div class="wrap foot"><p>You look good. Go.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
+</html>
